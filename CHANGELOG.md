@@ -5,6 +5,33 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.22] - 2026-12-03
+
+### Security
+
+- CVE-2026-129975 (MEDIUM) in `libgpgme-dev` 2.0.1-2build1, fixed in 2.0.1-2ubuntu0.1 (`ubuntu-dev`)
+- CVE-2026-129975 (MEDIUM) in `libgpgme45` 2.0.1-2build1, fixed in 2.0.1-2ubuntu0.1 (`ubuntu-dev`)
+- CVE-2026-52584 (MEDIUM) in `libjxl-dev` 0.11.1-6ubuntu4.2, fixed in 0.11.1-6ubuntu4.3 (`ubuntu-dev`)
+- CVE-2026-52584 (MEDIUM) in `libjxl0.11` 0.11.1-6ubuntu4.2, fixed in 0.11.1-6ubuntu4.3 (`ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `bsdutils` 1:2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `libblkid1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `libmount1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `libsmartcols1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `libuuid1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `login` 1:4.16.0-2+really2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `mount` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `util-linux` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-76642 (MEDIUM) in `uuid-dev` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `bsdutils` 1:2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `libblkid1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `libmount1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `libsmartcols1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `libuuid1` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `login` 1:4.16.0-2+really2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `mount` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `util-linux` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-78408 (MEDIUM) in `uuid-dev` 2.41.3-3ubuntu2.2, fixed in 2.41.3-3ubuntu2.4 (`ubuntu-dev`)
+
 ## [3.0.21] - 2026-12-02
 
 ### Security
