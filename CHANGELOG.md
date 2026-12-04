@@ -5,6 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.24] - 2026-12-04
+
+### Security
+
+- CVE-2026-48959 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48959 (MEDIUM) in `perl` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48959 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-48959 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48961 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48961 (MEDIUM) in `perl` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48961 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-48961 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48962 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48962 (MEDIUM) in `perl` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-48962 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-48962 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-7017 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-7017 (MEDIUM) in `perl` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-7017 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-7017 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-9538 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-9538 (MEDIUM) in `perl` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+- CVE-2026-9538 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-9538 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.4, fixed in 5.40.1-7ubuntu0.5 (`ubuntu-dev`)
+
 ## [3.0.23] - 2026-12-03
 
 ### Changed
