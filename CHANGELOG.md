@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.28] - 2026-12-12
+
+### Security
+
+- CVE-2026-102010 (MEDIUM) in `gcc-16-base` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libasan8` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libatomic1` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libcc1-0` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libgcc-s1` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libgfortran5` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libgomp1` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libhwasan0` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libitm1` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `liblsan0` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libquadmath0` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libstdc++6` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libtsan2` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+- CVE-2026-102010 (MEDIUM) in `libubsan1` 16-20260322-1ubuntu1, fixed in 16-20260322-1ubuntu1.1 (`ubuntu-dev`)
+
 ## [3.0.27] - 2026-12-10
 
 ### Security
