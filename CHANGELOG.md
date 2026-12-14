@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.29] - 2026-12-14
+
+### Security
+
+- CVE-2026-17591 (MEDIUM) in `libarchive-dev` 3.8.5-1ubuntu2.3, fixed in 3.8.5-1ubuntu2.4 (`ubuntu-dev`)
+- CVE-2026-17591 (MEDIUM) in `libarchive13t64` 3.8.5-1ubuntu2.3, fixed in 3.8.5-1ubuntu2.4 (`ubuntu-dev`)
+
 ## [3.0.28] - 2026-12-12
 
 ### Security
