@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.30] - 2026-12-15
+
+### Security
+
+- CVE-2026-140038 (MEDIUM) in `binutils` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `binutils-common` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `binutils-x86-64-linux-gnu` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `libbinutils` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `libctf-nobfd0` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `libctf0` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `libgprofng0` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-140038 (MEDIUM) in `libsframe3` 2.46-3ubuntu2.1, fixed in 2.46-3ubuntu2.2 (`ubuntu-dev`)
+- CVE-2026-35370 (MEDIUM) in `rust-coreutils` 0.10.0-1ubuntu2~26.04.1, fixed in 0.10.0-1ubuntu2~26.04.2 (`ubuntu`, `ubuntu-dev`)
+
 ## [3.0.29] - 2026-12-14
 
 ### Security
