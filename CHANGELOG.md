@@ -5,6 +5,48 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.36] - 2026-12-18
+
+### Security
+
+- CVE-2021-31879 (MEDIUM) in `wget` 1.25.0-2ubuntu4.4, fixed in 1.25.0-2ubuntu4.5 (`ubuntu-dev`)
+- CVE-2025-15649 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2025-15649 (MEDIUM) in `perl` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2025-15649 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu`, `ubuntu-dev`)
+- CVE-2025-15649 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2025-60876 (LOW) in `busybox` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2025-60876 (LOW) in `busybox-binsh` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2025-60876 (LOW) in `ssl_client` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-119586 (HIGH) in `sqlite` 3.54.1-r0, fixed in 3.54.1-r1 (`alpine`, `alpine-dev`)
+- CVE-2026-119586 (HIGH) in `sqlite-dev` 3.54.1-r0, fixed in 3.54.1-r1 (`alpine-dev`)
+- CVE-2026-119586 (HIGH) in `sqlite-libs` 3.54.1-r0, fixed in 3.54.1-r1 (`alpine`, `alpine-dev`)
+- CVE-2026-124747 (HIGH) in `busybox` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-124747 (HIGH) in `busybox-binsh` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-124747 (HIGH) in `ssl_client` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-148636 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-148636 (MEDIUM) in `perl` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-148636 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-148636 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-150246 (HIGH) in `login.defs` 1:4.17.4-2ubuntu3.1, fixed in 1:4.17.4-2ubuntu3.2 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-150246 (HIGH) in `passwd` 1:4.17.4-2ubuntu3.1, fixed in 1:4.17.4-2ubuntu3.2 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-16599 (LOW) in `wget` 1.25.0-2ubuntu4.4, fixed in 1.25.0-2ubuntu4.5 (`ubuntu-dev`)
+- CVE-2026-38753 (MEDIUM) in `busybox` 1.37.0-r32, fixed in 1.37.0-r34 (`alpine`, `alpine-dev`)
+- CVE-2026-38753 (MEDIUM) in `busybox-binsh` 1.37.0-r32, fixed in 1.37.0-r34 (`alpine`, `alpine-dev`)
+- CVE-2026-38753 (MEDIUM) in `ssl_client` 1.37.0-r32, fixed in 1.37.0-r34 (`alpine`, `alpine-dev`)
+- CVE-2026-38754 (HIGH) in `busybox` 1.37.0-r32, fixed in 1.37.0-r33 (`alpine`, `alpine-dev`)
+- CVE-2026-38754 (HIGH) in `busybox-binsh` 1.37.0-r32, fixed in 1.37.0-r33 (`alpine`, `alpine-dev`)
+- CVE-2026-38754 (HIGH) in `ssl_client` 1.37.0-r32, fixed in 1.37.0-r33 (`alpine`, `alpine-dev`)
+- CVE-2026-38755 (MEDIUM) in `busybox` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-38755 (MEDIUM) in `busybox-binsh` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-38755 (MEDIUM) in `ssl_client` 1.37.0-r32, fixed in 1.37.0-r35 (`alpine`, `alpine-dev`)
+- CVE-2026-40558 (MEDIUM) in `libperl5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-40558 (MEDIUM) in `perl` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-40558 (MEDIUM) in `perl-base` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-40558 (MEDIUM) in `perl-modules-5.40` 5.40.1-7ubuntu0.5, fixed in 5.40.1-7ubuntu0.6 (`ubuntu-dev`)
+- CVE-2026-82522 (MEDIUM) in `libjxl-dev` 0.11.1-6ubuntu4.3, fixed in 0.11.1-6ubuntu4.4 (`ubuntu-dev`)
+- CVE-2026-82522 (MEDIUM) in `libjxl0.11` 0.11.1-6ubuntu4.3, fixed in 0.11.1-6ubuntu4.4 (`ubuntu-dev`)
+- CVE-2026-91094 (MEDIUM) in `dpkg` 1.23.7ubuntu1, fixed in 1.23.7ubuntu1.1 (`ubuntu`, `ubuntu-dev`)
+
 ## [3.0.35] - 2026-12-18
 
 ### Security
