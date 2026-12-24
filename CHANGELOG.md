@@ -5,6 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.45] - 2026-12-24
+
+### Security
+
+- CVE-2026-146837 (MEDIUM) in `libc-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146837 (MEDIUM) in `libc-dev-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+- CVE-2026-146837 (MEDIUM) in `libc-gconv-modules-extra` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146837 (MEDIUM) in `libc6` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146837 (MEDIUM) in `libc6-dev` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+- CVE-2026-146838 (MEDIUM) in `libc-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146838 (MEDIUM) in `libc-dev-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+- CVE-2026-146838 (MEDIUM) in `libc-gconv-modules-extra` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146838 (MEDIUM) in `libc6` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-146838 (MEDIUM) in `libc6-dev` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+- CVE-2026-148716 (MEDIUM) in `libc-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-148716 (MEDIUM) in `libc-dev-bin` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+- CVE-2026-148716 (MEDIUM) in `libc-gconv-modules-extra` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-148716 (MEDIUM) in `libc6` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu`, `ubuntu-dev`)
+- CVE-2026-148716 (MEDIUM) in `libc6-dev` 2.43-2ubuntu2.8, fixed in 2.43-2ubuntu2.9 (`ubuntu-dev`)
+
 ## [3.0.44] - 2026-12-22
 
 ### Security
