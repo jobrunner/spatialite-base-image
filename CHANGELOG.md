@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.46] - 2026-12-29
+
+### Security
+
+- CVE-2026-158231 (MEDIUM) in `libjxl-dev` 0.11.1-6ubuntu4.4, fixed in 0.11.1-6ubuntu4.5 (`ubuntu-dev`)
+- CVE-2026-158231 (MEDIUM) in `libjxl0.11` 0.11.1-6ubuntu4.4, fixed in 0.11.1-6ubuntu4.5 (`ubuntu-dev`)
+
 ## [3.0.45] - 2026-12-24
 
 ### Security
