@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.47] - 2026-12-31
+
+### Security
+
+- CVE-2026-154739 (HIGH) in `sqlite` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine`, `alpine-dev`)
+- CVE-2026-154739 (HIGH) in `sqlite-dev` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine-dev`)
+- CVE-2026-154739 (HIGH) in `sqlite-libs` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine`, `alpine-dev`)
+- CVE-2026-154740 (HIGH) in `sqlite` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine`, `alpine-dev`)
+- CVE-2026-154740 (HIGH) in `sqlite-dev` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine-dev`)
+- CVE-2026-154740 (HIGH) in `sqlite-libs` 3.54.1-r1, fixed in 3.54.1-r2 (`alpine`, `alpine-dev`)
+
 ## [3.0.46] - 2026-12-29
 
 ### Security
