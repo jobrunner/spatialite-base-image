@@ -12,10 +12,10 @@ name: Refresh Release PRs
 on:
   push:
     branches: [master]
-  # pull_request_target: also runs for PRs with merge conflicts (pull_request
-  # does not). Runs master's workflow and scripts, never code from the PR.
-  pull_request_target:
-    types: [labeled]
+  # A freshly labelled PR is refreshed by the next push to master or a manual
+  # run: pull_request_target (the only PR event that also fires for PRs with
+  # merge conflicts) is blocked by GitHub's default Actions policy for public
+  # repositories.
   workflow_dispatch:
 
 permissions:
@@ -26,12 +26,6 @@ env:
 
 jobs:
   refresh:
-    if: >-
-      github.event_name != 'pull_request_target' ||
-      (github.event.label.name == 'auto-version' &&
-       github.event.pull_request.head.repo.full_name == github.repository)
-    # On the job, not the workflow: skipped runs (other labels) never enter
-    # the group, so they cannot replace a pending refresh
     concurrency:
       group: refresh-release-prs
       cancel-in-progress: false
