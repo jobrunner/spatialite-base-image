@@ -18,14 +18,12 @@ on:
   # taken VERSION) right after it: rebase them immediately
   push:
     branches: [main, master]
-  # Checkboxes ticked by a human in the Dependency Dashboard or in a Renovate
-  # PR take effect right away instead of on the next hourly run.
-  # pull_request_target, not pull_request: GitHub does not run pull_request
-  # workflows for PRs with merge conflicts - exactly the PRs that need the
-  # rebase. Safe here: it runs master's workflow and never checks out PR code.
+  # Checkboxes ticked by a human in the Dependency Dashboard take effect right
+  # away instead of on the next hourly run. The rebase checkbox in a Renovate
+  # PR is picked up by the next hourly run: pull_request_target (the only PR
+  # event that also fires for PRs with merge conflicts) is blocked by GitHub's
+  # default Actions policy for public repositories.
   issues:
-    types: [edited]
-  pull_request_target:
     types: [edited]
 
 permissions:
@@ -36,15 +34,10 @@ jobs:
     # Only human edits that tick a checkbox. Renovate's own edits (as the
     # GitHub App, sender type Bot) must not trigger another run.
     if: >-
-      (github.event_name != 'issues' && github.event_name != 'pull_request_target') ||
-      (github.event.sender.type != 'Bot' && (
-        (github.event_name == 'issues' &&
-         github.event.issue.title == 'Dependency Dashboard' &&
-         contains(github.event.issue.body, '- [x] <!--')) ||
-        (github.event_name == 'pull_request_target' &&
-         startsWith(github.event.pull_request.head.ref, 'renovate/') &&
-         github.event.pull_request.head.repo.full_name == github.repository &&
-         contains(github.event.pull_request.body, '- [x] <!-- rebase-check -->'))))
+      github.event_name != 'issues' ||
+      (github.event.sender.type != 'Bot' &&
+       github.event.issue.title == 'Dependency Dashboard' &&
+       contains(github.event.issue.body, '- [x] <!--'))
     # On the job, not the workflow: skipped runs (bot edits) never enter the
     # group, so they cannot replace a pending run that was really requested
     concurrency:
